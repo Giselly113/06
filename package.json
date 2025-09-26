@@ -1,0 +1,8 @@
+{
+  "name": "meu-pwa",
+  "version": "1.0.0",
+  "scripts": {
+    "pwa:init": "node scripts/initPWA.js"
+  },
+  "devDependencies": {}
+}
